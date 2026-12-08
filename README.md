@@ -1,3 +1,5 @@
+**Działająca aplikacja:** https://ptasi-dziennik.onrender.com
+
 # Misja: Ptasi Dziennik offline-first
 
 **Ptasi Dziennik** to aplikacja do notowania obserwacji ptaków w terenie. Problem: w lesie
