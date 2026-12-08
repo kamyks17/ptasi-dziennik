@@ -1,0 +1,23 @@
+[
+  {
+    "id": "start-1",
+    "gatunek": "bogatka",
+    "liczba": 2,
+    "miejsce": "Park Śląski",
+    "data": "2026-11-20T08:15:00Z"
+  },
+  {
+    "id": "start-2",
+    "gatunek": "rudzik",
+    "liczba": 1,
+    "miejsce": "Ogród za akademikiem",
+    "data": "2026-11-21T14:40:00Z"
+  },
+  {
+    "id": "start-3",
+    "gatunek": "kos",
+    "liczba": 3,
+    "miejsce": "Las Kabacki",
+    "data": "2026-11-22T07:05:00Z"
+  }
+]
